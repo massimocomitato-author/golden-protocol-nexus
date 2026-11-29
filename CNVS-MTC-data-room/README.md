@@ -98,7 +98,7 @@ SHA-256 entry:
 
 ```text
 SHA256: eae4c792c0553c1babcf0df89c617907ac1403199f0e25c61639f8a43eacf84c
-Size: 6580950bytes
+Size: 6580950 bytes
 ```
 
 ```text
@@ -109,7 +109,7 @@ SHA-256 entry:
 
 ```text
 SHA256: a0774f61f37f75a787704d0297f1bcdfa85611948252e58c8d7ab9d11fb6d91f
-Size: 5390336  bytes
+Size: 5390336 bytes
 ```
 
 ---
