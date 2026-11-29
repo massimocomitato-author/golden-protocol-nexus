@@ -97,8 +97,8 @@ reports/academic_report_mc_test.pdf
 SHA-256 entry:
 
 ```text
-SHA256: abbe76d79de39a6a905e5df989aab3062eb92ccdb8630999dd007aee962c56d6
-Size: 6577637 bytes
+SHA256: eae4c792c0553c1babcf0df89c617907ac1403199f0e25c61639f8a43eacf84c
+Size: 6580950bytes
 ```
 
 ```text
