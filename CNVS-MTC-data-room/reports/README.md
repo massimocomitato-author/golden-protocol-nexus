@@ -4,7 +4,7 @@ This directory contains the official documentation and technical reports for the
 
 ## Contents
 
-1. **`Report_Monte_Carlo_ENG.pdf`**
+1. **`academic_report_mc_test.pdf`**
    - **Title:** MTC Technical Report: Stochastic and Empirical Evaluation of the CNVS Framework.
    - **Description:** The foundational stochastic evaluation, theoretical analysis, and Monte Carlo test logs (Tests 1-12) of the CNVS framework.
 
