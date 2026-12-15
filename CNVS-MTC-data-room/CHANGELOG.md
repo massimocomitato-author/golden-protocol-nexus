@@ -4,6 +4,45 @@ All notable changes to the CNVS MTC Data Room are documented in this file.
 
 ---
 
+## [2.0.0] - 2026-12-12
+
+### Added
+
+- Public structure of the CNVS MTC Data Room.
+- CNVS, Monte Carlo Test Suite: Executable Validation Report: `CNVS_Monte_Carlo_Test_Suite_Executable_Validation_Report.pdf`.
+- Repository documentation files:
+  - `README.md`
+  - `LICENSE-DOCS.md`
+  - `LICENSE-CODE.md`
+  - `AI_USE_STATEMENT.md`
+  - `CHANGELOG.md`
+  - `MANIFEST.md`
+  - `ENGINEERING_LIMITATIONS.md`
+- repository folders:
+  - `reports/`
+  - `python/`
+  - `python/projective_tests/`
+  - `python/empirical_tests/`
+  - `python/protocol_engineering_tests/`
+  - `html-js/`
+  - `html-js/interactive_tests`
+  - `figures/`
+  - `outputs/`
+  - `provenance/`
+  - `archive/`
+- Also enabled license separation between documentation and code (two different legal protection Licenses).
+- AI use disclosure.
+- Provenance and timestamping structure.
+
+
+
+
+
+
+
+
+
+
 ## [1.0.0] - 2026-07-08
 
 ### Added
