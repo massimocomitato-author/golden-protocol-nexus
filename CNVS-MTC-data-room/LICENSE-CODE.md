@@ -77,7 +77,7 @@ This includes, without limitation:
 
 ## Evaluation Notice
 
-The code is provided as an evaluation and research artifact supporting the CNVS MTC Technical Report.
+The code is provided as an evaluation and research artifact supporting "the CNVS, Monte Carlo Test Suite: Executable Validation Report".
 
 It is not provided as production software.
 
