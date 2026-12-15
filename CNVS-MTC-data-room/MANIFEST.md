@@ -9,7 +9,7 @@ Author: **Massimo Comitato** Date: **2026-07-08** Repository: **cnvs-mtc-data-ro
 ## Current Main Artifacts
 
 ```text
-Report_Monte_Carlo_ENG.pdf
+CNVS_Monte_Carlo_Test_Suite_Executable_Validation_Report.pdf
 ```
 
 Description:
@@ -39,13 +39,14 @@ CURRENT
 ---
 
 ```text
-ing_mtc_report_eng_v3.pdf
+ing_mtc_report_eng_v4.pdf
 ```
 
 Description:
 
 ```text
-CNVS Framework: Engineering-Hardened Execution Report (Tests 13-15)
+ Empirical Validation and Engineering-Hardened Execution of the CNVS Framework
+(Tests 13-15)
 ```
 
 SHA-256:
