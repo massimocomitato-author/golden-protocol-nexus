@@ -15,7 +15,7 @@ Report_Monte_Carlo_ENG.pdf
 Description:
 
 ```text
-MTC Technical Report: Stochastic and Empirical Evaluation of the CNVS Framework.
+CNVS, Monte Carlo Test Suite: Executable Validation Report
 ```
 
 SHA-256:
@@ -87,8 +87,8 @@ CURRENT
 
 | File | Folder | Status | Notes |
 |---|---|---|---|
-| `Report_Monte_Carlo_ENG.pdf` | `reports/` | Current | Final MTC Technical Report (Tests 1-12) |
-| `ing_mtc_report_eng_v3.pdf` | `reports/` | Current | Engineering-Hardened Execution Report (Tests 13-15) |
+| `CNVS_Monte_Carlo_Test_Suite_Executable_Validation_Report.pdf` | `reports/` | Current | CNVS, Monte Carlo Test Suite: Executable Validation Report (Tests 1-12) |
+| `ing_mtc_report_eng_v4.pdf` | `reports/` | Current | Empirical Validation and Engineering-Hardened Execution of the CNVS Framework (Tests 13-15) |
 
 ---
 
