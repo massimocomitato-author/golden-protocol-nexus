@@ -79,7 +79,7 @@ A fragment that is locally plausible but placed in the wrong relational position
 
 ### V_L — Local Coherence and Convergence
 
-V_L represents local admissibility and measures the convergence with respect to the unrevealed internal data..
+V_L represents local admissibility and measures the convergence with respect to the unrevealed internal data.
 
 In the metaphor, this corresponds to the physical orientation or local compatibility of a fragment. A forged fragment may appear to interlock visually with its immediate neighbors and may therefore pass local checks.
 
