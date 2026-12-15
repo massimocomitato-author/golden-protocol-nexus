@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this repository or the CNVS MTC Technical Report, please cite it as below."
-title: "CNVS MTC Data Room: Monte Carlo Test Suite and Executable Evaluation Environment for Closed Native Verification Systems"
+title: "MTC Technical Report: Stochastic and Empirical Evaluation of the CNVS Framework"
 type: software
 authors:
   - family-names: "Comitato"
     given-names: "Massimo"
 year: 2026
-version: "1.0.0"
+version: "2.0.0"
 date-released: "2026-07-08"
 abstract: >-
   The CNVS MTC Data Room contains the Monte Carlo Test Suite, executable
@@ -28,8 +28,8 @@ keywords:
   - adversarial reconstruction
   - stochastic testing
 license: "LicenseRef-DOCS-CC-BY-NC-4.0-and-CODE-PolyForm-Noncommercial-1.0.0"
-repository-code: "https://github.com/"
-url: "https://github.com/"
+repository-code: "https://github.com/massimocomitato-author/golden-protocol-nexus"
+url: "https://github.com/massimocomitato-author/golden-protocol-nexus"
 preferred-citation:
   type: report
   title: "MTC Technical Report: Stochastic and Empirical Evaluation of the CNVS Framework"
