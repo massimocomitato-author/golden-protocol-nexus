@@ -2,7 +2,7 @@
 
 **CNVS MTC Data Room** contains the Monte Carlo Test Suite, executable evaluation environments, figures, reports, and provenance material for the **Closed Native Verification Systems (CNVS)** framework.
 
-Author: **Massimo Comitato** Repository scope: **MTC Technical Report, Monte Carlo simulations, executable structural tests, interactive dashboards, figures, outputs, and provenance records.**
+Author: **Massimo Comitato** Repository scope: **CNVS, Monte Carlo Test Suite: Executable Validation Report, Monte Carlo simulations, executable structural tests, interactive dashboards, figures, outputs, and provenance records.**
 
 ---
 
@@ -40,8 +40,8 @@ cnvs-mtc-data-room/
 ├── ENGINEERING_LIMITATIONS.md
 │
 ├── reports/
-│   ├── academic_report_mc_test.pdf
-│   └── ing_mtc_report_eng_v3.pdf
+│   ├── CNVS_Monte_Carlo_Test_Suite_Executable_Validation_Report.pdf
+│   └── ing_mtc_report_eng_v4.pdf
 │
 ├── python/
 │   ├── projective_tests/
