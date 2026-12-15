@@ -1,6 +1,6 @@
 cff-version: 1.3.0
 message: "If you use this repository or the CNVS MTC Technical Report, please cite it as below."
-title: "MTC Technical Report: Stochastic and Empirical Evaluation of the CNVS Framework"
+title: "CNVS, Monte Carlo Test Suite: Executable Validation Report"
 type: software
 authors:
   - family-names: "Comitato"
