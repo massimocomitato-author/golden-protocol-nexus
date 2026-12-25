@@ -40,7 +40,7 @@ Golden Protocol Nexus replaces this model:
 
 ## Documents
 
-- 📄 [Founder Paper](https://github.com/massimocomitato-author/golden-protocol-nexus/blob/main/documents/Golden_Protocol_Nexus_Architectural_Framework_v6.6.pdf)
+- 📄 [Foundational Architectural Paper](https://github.com/massimocomitato-author/golden-protocol-nexus/blob/main/documents/Golden_Protocol_Nexus_Architectural_Framework_v6.6.pdf)
 - 📄 [Concise Paper](https://github.com/massimocomitato-author/golden-protocol-nexus/blob/main/whitepapers/Golden_Protocol_Nexus_Conciser_Paper.pdf)
 - 📄 [Ultra Summary](https://github.com/massimocomitato-author/golden-protocol-nexus/blob/main/whitepapers/Golden_Protocol_Nexus_Ultra_Summary.pdf)
 
@@ -48,7 +48,7 @@ Golden Protocol Nexus replaces this model:
 
 ## Cryptographic Proof
 
-**SHA256 (Founder Paper):**  
+**SHA256 (Foundational Architectural Paper):**  
 Golden_Protocol_Nexus_Architectural_Framework_v6.6.pdf 1.905.819 byte
 `0c86a0d2b50a034cada033ddefa57e255e40c6f1b1a7111d15818ca2e70f6ba2`
 
