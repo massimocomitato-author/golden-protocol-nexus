@@ -40,7 +40,7 @@ Golden Protocol Nexus replaces this model:
 
 ## Documents
 
-- 📄 [Founder Paper](https://github.com/massimocomitato-author/golden-protocol-nexus/blob/main/documents/Golden_Protocol_Nexus_v6.3_Architectural_Framework.pdf)
+- 📄 [Founder Paper](https://github.com/massimocomitato-author/golden-protocol-nexus/blob/main/documents/Golden_Protocol_Nexus_Architectural_Framework_v6.6.pdf)
 - 📄 [Concise Paper](https://github.com/massimocomitato-author/golden-protocol-nexus/blob/main/whitepapers/Golden_Protocol_Nexus_Conciser_Paper.pdf)
 - 📄 [Ultra Summary](https://github.com/massimocomitato-author/golden-protocol-nexus/blob/main/whitepapers/Golden_Protocol_Nexus_Ultra_Summary.pdf)
 
@@ -49,13 +49,13 @@ Golden Protocol Nexus replaces this model:
 ## Cryptographic Proof
 
 **SHA256 (Founder Paper):**  
-Golden_Protocol_Nexus_v6.3_Architectural_Framework.pdf 1.8 MB
-`21b8298b21be3e526aabc878c98b989c76ffdbf9976d69fb41ab88f28a0da610`
+Golden_Protocol_Nexus_Architectural_Framework_v6.6.pdf 1.905.819 byte
+`0c86a0d2b50a034cada033ddefa57e255e40c6f1b1a7111d15818ca2e70f6ba2`
 
   
 **Bitcoin Timestamp:**  
 Anchored via OpenTimestamps  
-Date: 2026-04-27 (CET)
+Date: 2026-12-23 (CET)
 ---
 
 ## Concept
