@@ -91,25 +91,25 @@ cnvs-mtc-data-room/
 ## Current Main Reports
 
 ```text
-reports/academic_report_mc_test.pdf
+reports/CNVS_Monte_Carlo_Test_Suite_Executable_Validation_Report.pdf
 ```
 
 SHA-256 entry:
 
 ```text
-SHA256: eae4c792c0553c1babcf0df89c617907ac1403199f0e25c61639f8a43eacf84c
-Size: 6580950 bytes
+SHA256: 366c7786f1387fb0f44ce776292ef55133fe8f2bd5b7b3210ff7348eba3ffb78
+Size: 6.693.414 byte
 ```
 
 ```text
-reports/ing_mtc_report_eng_v3.pdf
+reports/ing_mtc_report_eng_v4.pdf
 ```
 
 SHA-256 entry:
 
 ```text
-SHA256: a0774f61f37f75a787704d0297f1bcdfa85611948252e58c8d7ab9d11fb6d91f
-Size: 5390336 bytes
+SHA256: d9129d1c295ce3bf6e2a0e0a952ff7bd1fd084f8949f6abd2ab6398593c589b3
+Size: 3.841.513 byte
 ```
 
 ---
@@ -166,7 +166,7 @@ Commercial use is not authorized without prior written permission from the autho
 Please cite this repository and the associated Technical Reports as:
 
 ```text
-Comitato, M. (2026). CNVS MTC Data Room: Monte Carlo Test Suite and Executable Evaluation Environment for Closed Native Verification Systems. Version 3.0.
+Comitato, M. (2026). CNVS MTC Data Room: Monte Carlo Test Suite and Executable Evaluation Environment for Closed Native Verification Systems. Version 7.0.
 ```
 
 ---
