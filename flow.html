@@ -265,11 +265,20 @@ Direct coordination between participants is minimized.
 </div>
 
 <div class="step">
-<b>Vault Entry and Audit</b>
-The asset enters vault custody.
-The auditors carry out the task assigned by the Protocol (SOR) and issue an observation attestation with a cryptographic signature.
+<b>Vault Entry and Blind Observation</b>
+The asset enter vault custody (CA), and randomly assigned auditors perform
+  single-attribute physical measurements, returning signed
+  observation records (SOR).
 </div>
 
+<div class="step">
+<b>Protocol Validation Layer</b>
+Isolated bottom-up protocol functions (V_L --> V_G) verify
+  cryptographic signatures, hiddens-target convergence, and
+  reserve invariants without human validators.
+</div>
+
+  
 <div class="step">
 <b>VRS Expansion</b>
 The verified asset is added to the Verified Reserve State,
@@ -308,21 +317,17 @@ acquire VRS ownership, and later become a seller.
 </div>
 
 <div class="step">
-<b>Audit Consistency Check</b>
-Auditors verify that the VRS remains consistent and valid.
+<b>Allocation Map & VRS Conservation</b>
+Without moving physical gold or requiring new auditor intervention, the Protocol remaps vault
+  portions across buyer and change (MapOk) while preserving ongoing
+  cyclical ispection clocks.
 </div>
 
 <div class="step">
-<b>Validation Layer</b>
-The Protocol verifies shard integrity, ownership status, and invariants via a bottom-up system.
-</div>
-
-<div class="step">
-<b>Ownership Reallocation</b>
-Ownership is reassigned through a state transition.
-No physical transfer takes place.
-Reassignment involves the regeneration, combination, and splitting of shards,
-  along with a remapping of their distribution.
+<b>Deterministic Settlement Check</b>
+Protocol precidates (V_GPN) verify cryptographic authorization,
+  input liveness, shard-map exclusivity, and VRS invariants prior
+  to atomic state transition.
 </div>
 
 </div>
