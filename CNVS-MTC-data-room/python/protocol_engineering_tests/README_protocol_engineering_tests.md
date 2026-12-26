@@ -181,7 +181,7 @@ They do not include:
 - hardware security modules;
 - side-channel protection;
 - complete `R_int` production topology;
-- validator identity lifecycle;
+- verifier identity lifecycle;
 - full adversarial adaptive strategy space;
 - operational deployment hardening.
 
@@ -204,4 +204,4 @@ protocol_engineering_tests/
 ├── test_13_outputs/
 ├── test_14_full_pipeline_outputs/
 └── test_15_m_sensitivity_outputs/
-'''
+```
