@@ -26,9 +26,6 @@ All notable changes to the CNVS MTC Data Room are documented in this file.
   - `python/protocol_engineering_tests/`
   - `html-js/`
   - `html-js/interactive_tests`
-  - `figures/`
-  - `outputs/`
-  - `provenance/`
   - `archive/`
 - Also enabled license separation between documentation and code (two different legal protection Licenses).
 - AI use disclosure.
