@@ -7,7 +7,7 @@ authors:
     given-names: "Massimo"
 year: 2026
 version: "2.0.0"
-date-released: "2026-07-08"
+date-released: "2026-12-23"
 abstract: >-
   The CNVS MTC Data Room contains the Monte Carlo Test Suite, executable
   evaluation environments, interactive dashboards, engineering-hardening tests,
@@ -32,7 +32,7 @@ repository-code: "https://github.com/massimocomitato-author/golden-protocol-nexu
 url: "https://github.com/massimocomitato-author/golden-protocol-nexus"
 preferred-citation:
   type: report
-  title: "MTC Technical Report: Stochastic and Empirical Evaluation of the CNVS Framework"
+  title: "CNVS Monte Carlo Test Suite: Executable Validation Report"
   authors:
     - family-names: "Comitato"
       given-names: "Massimo"
