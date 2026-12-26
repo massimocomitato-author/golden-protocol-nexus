@@ -2,7 +2,7 @@
 
 # CNVS MTC Data Room Manifest
 
-Author: **Massimo Comitato** Date: **2026-07-08** Repository: **cnvs-mtc-data-room** Project: **Closed Native Verification Systems — Monte Carlo Test Suite**
+Author: **Massimo Comitato** Date: **2026-12-23** Repository: **cnvs-mtc-data-room** Project: **Closed Native Verification Systems — Monte Carlo Test Suite**
 
 ---
 
@@ -106,7 +106,7 @@ CURRENT
 | Test 10 | `test_10_full_structural_semantic_model.py` | `python/empirical_tests/` | Current |
 | Test 11 | `test_11_fragmentation_sensitivity.py` | `python/empirical_tests/` | Current |
 | Test 12 | `test_12_entropy_calibrated_topology_invariant_leakage.py` | `python/empirical_tests/` | Current |
-| Test 13 | `test_13_engineering_hardened_256bit_fragmentation` | `python/protocol_engineering_tests/` | Current |
+| Test 13 | `test_13_engineering_hardened_256bit_fragmentation.py` | `python/protocol_engineering_tests/` | Current |
 | Test 14 | `test_14_semantic_end_to_end_cnvs_full_pipeline.py` | `python/protocol_engineering_tests/` | Current |
 | Test 15 | `test_15_cnvs_m_sensitivity_full_pipeline.py` | `python/protocol_engineering_tests/` | Current |
 
