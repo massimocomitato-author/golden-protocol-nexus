@@ -76,11 +76,6 @@ cnvs-mtc-data-room/
 │   ├── test_07_reconstruction_decay_dashboard.html
 │   └── test_08_dynamic_entropy_erosion_dashboard.html
 │
-├── provenance/
-│   ├── timestamp_manifest.md
-│   ├── hashes_sha256.txt
-│   └── opentimestamps/
-│
 └── archive/
     ├── deprecated_tests/
     └── old_reports/
