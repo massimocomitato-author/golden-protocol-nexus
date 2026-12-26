@@ -40,7 +40,7 @@ They are designed to demonstrate that a candidate state may pass local syntactic
 This folder includes:
 
 ```text
-Architectural_Notice.md
+ARCHITECTURAL_NOTICE.md
 ```
 
 The notice explains the simplification boundary of the empirical tests.
