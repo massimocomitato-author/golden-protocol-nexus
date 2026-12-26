@@ -80,7 +80,7 @@ The `--smoke` flag strictly reduces the computational budget (iterations per cyc
 
 ## Outputs
 
-All execution artifacts are automatically routed to a dynamically generated folder (`test_14_outputs` by default). The suite generates:
+All execution artifacts are automatically routed to a dynamically generated folder (`test_14_full_pipeline_outputs` by default). The suite generates:
 *   High-resolution `.csv` data tables charting failure rates across V_L, Cons_R, and Inv_C.
 *   `.png` plots comparing empirical acceptance rates against exact theoretical models.
 *   A comprehensive JSON manifest containing the cryptographic seed records, matrix ranks, and simulation conditions for deterministic reproducibility.
