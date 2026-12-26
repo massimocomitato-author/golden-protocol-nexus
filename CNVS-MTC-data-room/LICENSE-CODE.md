@@ -105,6 +105,31 @@ Commercial licensing, enterprise evaluation, or implementation rights require pr
 Massimo Comitato
 ```
 
+# Documentation License
+
+Copyright © 2026 Massimo Comitato.
+
+The documentation, reports, figures, diagrams, explanatory texts, screenshots, and non-code materials contained in this repository are licensed under:
+
+```text
+Creative Commons Attribution-NonCommercial 4.0 International
+SPDX-License-Identifier: CC-BY-NC-4.0
+```
+
+Official license page:
+
+```text
+https://creativecommons.org/licenses/by-nc/4.0/
+```
+
+Official legal code:
+
+```text
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+```
+
+---
+
 ---
 
 <span style="font-size: 1.2em; font-weight: bold;"> The header of the source files contains the following reference to the specific License (if the following reference is not included, the Legal clause still applies, which binds all contents of this Repository to Non-Commercial Use without the Author's permission): </span>
