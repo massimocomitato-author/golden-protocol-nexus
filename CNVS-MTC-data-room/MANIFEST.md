@@ -164,25 +164,6 @@ File types:
 .csv
 .json
 ```
-
----
-
-## Provenance
-
-Provenance files are stored under:
-
-```text
-provenance/
-```
-
-Contents:
-
-| File | Purpose |
-|---|---|
-| `timestamp_manifest.md` | List of timestamped files |
-| `hashes_sha256.txt` | SHA-256 hashes of current artifacts |
-| `opentimestamps/` | OpenTimestamps proof files |
-
 ---
 
 ## Archive Policy
