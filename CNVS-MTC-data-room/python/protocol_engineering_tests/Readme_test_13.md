@@ -79,4 +79,4 @@ To run the test with a smaller iteration budget for faster review or debugging, 
 Execution artifacts are routed to dynamically generated folders (`test_13_outputs` and `test_13_figures`). The suite generates:
 - `test_13_results_[run_id].csv`: Raw Monte Carlo frequency data, Wilson 95% confidence intervals, and analytical references.
 - `test_13_metadata_[run_id].json`: The cryptographic metadata logging the 256-bit field constraints and execution times.
-- Four distinct high-resolution plots illustrating the decay of the reconstruction probability, the Monte Carlo scatter against theoretical limits, a Local-Pass/Global-Veto heatmap, and the maximum fragmentation limit ($m=1024$).
+- Five distinct high-resolution plots illustrating the decay of the reconstruction probability, the Monte Carlo scatter against theoretical limits, a Local-Pass/Global-Veto heatmap, and the maximum fragmentation limit ($m=1024$).
